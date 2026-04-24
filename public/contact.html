@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | ROSOMA</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="nav-inner">
+      <a class="brand" href="/">ROSOMA</a>
+      <div class="nav-links">
+        <a href="/">All Shopping</a>
+        <a href="/bags.html">Bags</a>
+        <a href="/shoes.html">Shoes</a>
+        <a href="/cart.html">Cart</a>
+        <a class="active" href="/contact.html">Contact</a>
+        <a href="/about.html">About</a>
+        <a data-admin-link hidden href="/admin.html">Admin</a>
+        <a data-signin-link href="/signin.html">Sign In</a>
+        <a data-signup-link href="/signup.html">Sign Up</a>
+        <span data-nav-user></span>
+        <button data-logout hidden>Logout</button>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="page-intro">
+      <h1>Contact Us</h1>
+      <p>Send ROSOMA a message about products, orders, or anything you would like to ask.</p>
+    </div>
+    <form class="form-card" data-contact-form>
+      <div class="form-grid">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" required>
+        </div>
+        <div class="field full">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+      </div>
+      <button class="button" type="submit">Send message</button>
+      <p class="message" data-message></p>
+    </form>
+  </main>
+  <footer class="footer">ROSOMA shopping website</footer>
+  <script src="/js/api.js"></script>
+  <script src="/js/contact.js"></script>
+</body>
+</html>

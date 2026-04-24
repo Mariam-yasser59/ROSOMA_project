@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Bags | ROSOMA</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-category="bags">
+  <header class="navbar">
+    <nav class="nav-inner">
+      <a class="brand" href="/">ROSOMA</a>
+      <div class="nav-links">
+        <a href="/">All Shopping</a>
+        <a class="active" href="/bags.html">Bags</a>
+        <a href="/shoes.html">Shoes</a>
+        <a href="/cart.html">Cart</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/about.html">About</a>
+        <a data-admin-link hidden href="/admin.html">Admin</a>
+        <a data-signin-link href="/signin.html">Sign In</a>
+        <a data-signup-link href="/signup.html">Sign Up</a>
+        <span data-nav-user></span>
+        <button data-logout hidden>Logout</button>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="page-intro">
+      <h1>Shop Bags</h1>
+      <p>Five gentle bag styles for tidy days and pretty errands.</p>
+    </div>
+    <div class="grid" data-products></div>
+  </main>
+  <footer class="footer">ROSOMA shopping website</footer>
+  <script src="/js/api.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

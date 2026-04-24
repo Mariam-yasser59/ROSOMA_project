@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | ROSOMA</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="nav-inner">
+      <a class="brand" href="/">ROSOMA</a>
+      <div class="nav-links">
+        <a href="/">All Shopping</a>
+        <a href="/bags.html">Bags</a>
+        <a href="/shoes.html">Shoes</a>
+        <a class="active" href="/cart.html">Cart</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/about.html">About</a>
+        <a data-admin-link hidden href="/admin.html">Admin</a>
+        <a data-signin-link href="/signin.html">Sign In</a>
+        <a data-signup-link href="/signup.html">Sign Up</a>
+        <span data-nav-user></span>
+        <button data-logout hidden>Logout</button>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="page-intro">
+      <h1>Your Cart</h1>
+      <p>Update quantities, remove items, and see your total.</p>
+    </div>
+    <section class="cart-list" data-cart-list></section>
+    <section class="cart-card cart-summary">
+      <h2>Total: <span data-cart-total>$0.00</span></h2>
+      <div class="cart-actions">
+        <a class="button light" href="/">Continue shopping</a>
+        <button class="button" type="button" data-checkout-toggle>Proceed to payment</button>
+      </div>
+    </section>
+
+    <section class="form-card checkout-panel" data-checkout-panel hidden>
+      <h2>Delivery and Payment</h2>
+      <form data-checkout-form>
+        <div class="form-grid">
+          <div class="field">
+            <label for="customerName">Full name</label>
+            <input id="customerName" name="customerName" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" required>
+          </div>
+          <div class="field full">
+            <label for="location">Delivery location</label>
+            <textarea id="location" name="location" placeholder="City, street, building, and any delivery notes" required></textarea>
+          </div>
+          <div class="field">
+            <label for="paymentMethod">Payment option</label>
+            <select id="paymentMethod" name="paymentMethod" required>
+              <option value="">Choose payment option</option>
+              <option value="cash">Cash on delivery</option>
+              <option value="card-demo">Demo credit/debit card</option>
+              <option value="wallet-demo">Demo mobile wallet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="contactEmail">Contact email</label>
+            <input id="contactEmail" name="contactEmail" type="email" required>
+          </div>
+          <div class="field full" data-card-demo hidden>
+            <label for="cardNumber">Demo card number</label>
+            <input id="cardNumber" name="cardNumber" inputmode="numeric" placeholder="4242 4242 4242 4242">
+          </div>
+        </div>
+        <button class="button" type="submit">Place order</button>
+        <p class="message" data-order-message></p>
+      </form>
+    </section>
+  </main>
+  <footer class="footer">ROSOMA shopping website</footer>
+  <script src="/js/api.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>

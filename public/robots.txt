@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin-hidden-panel
+Disallow: /internal/confidential-report
+
+# ROSOMA lab hint: these are fake local-only discovery targets.

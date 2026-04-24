@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Scoreboard | ROSOMA</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="nav-inner">
+      <a class="brand" href="/">ROSOMA</a>
+      <div class="nav-links">
+        <a href="/">All Shopping</a>
+        <a href="/bags.html">Bags</a>
+        <a href="/shoes.html">Shoes</a>
+        <a class="active" href="/scoreboard">Scoreboard</a>
+        <a href="/privacy-policy.html">Privacy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Lab hint: hidden route names are also listed in /robots.txt -->
+    <div class="page-intro">
+      <h1>Security Scoreboard</h1>
+      <p>Local-only educational checklist for fake ROSOMA demo data.</p>
+      <p class="message">Player: <span data-player-name>Guest Student</span></p>
+    </div>
+
+    <section class="admin-card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Attack</th>
+              <th>Goal</th>
+              <th>Hint</th>
+              <th>Status</th>
+              <th>Points</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Brute Force</td><td>Test repeated demo logins.</td><td>No rate limit or lockout on sign in.</td><td>Open</td><td>10</td></tr>
+            <tr><td>SQL Injection</td><td>Compare unsafe and safe search.</td><td>Use /search and /secure-search.</td><td>Open</td><td>20</td></tr>
+            <tr><td>Reflected XSS</td><td>Observe reflected search input.</td><td>Search text is reflected on /search.</td><td>Open</td><td>15</td></tr>
+            <tr><td>DOM XSS</td><td>Observe unsafe DOM write.</td><td>Use /scoreboard?name=.</td><td>Open</td><td>15</td></tr>
+            <tr><td>IDOR</td><td>View another fake user profile.</td><td>Change /profile?id=1.</td><td>Open</td><td>15</td></tr>
+            <tr><td>Hidden Admin</td><td>Discover an unlinked page.</td><td>Look at comments or robots.txt.</td><td>Open</td><td>10</td></tr>
+            <tr><td>Confidential Document</td><td>Find a fake internal report.</td><td>Look at robots.txt.</td><td>Open</td><td>15</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">ROSOMA local security lab</footer>
+  <script src="/js/scoreboard.js"></script>
+</body>
+</html>

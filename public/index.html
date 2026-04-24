@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROSOMA | Shoes and Bags</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="nav-inner">
+      <a class="brand" href="/">ROSOMA</a>
+      <div class="nav-links">
+        <a class="active" href="/">All Shopping</a>
+        <a href="/bags.html">Bags</a>
+        <a href="/shoes.html">Shoes</a>
+        <a href="/cart.html">Cart</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/about.html">About</a>
+        <a data-admin-link hidden href="/admin.html">Admin</a>
+        <a data-signin-link href="/signin.html">Sign In</a>
+        <a data-signup-link href="/signup.html">Sign Up</a>
+        <span data-nav-user></span>
+        <button data-logout hidden>Logout</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>ROSOMA</h1>
+        <p>Soft everyday shoes and bags selected for calm outfits, cute plans, and easy mornings.</p>
+        <div class="hero-actions">
+          <a class="button" href="/bags.html">Shop Bags</a>
+          <a class="button secondary" href="/shoes.html">Shop Shoes</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1000&q=80" alt="Elegant shoes and bag">
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="page-intro">
+        <h1>All Shopping</h1>
+        <p>Browse every ROSOMA sample product in one place.</p>
+      </div>
+      <div class="grid" data-products></div>
+    </section>
+  </main>
+
+  <!-- Lab hint: check /robots.txt during the security exercise. -->
+  <footer class="footer">ROSOMA shopping website · <a href="/scoreboard">Scoreboard</a> · <a href="/privacy-policy.html">Privacy</a></footer>
+  <script src="/js/api.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

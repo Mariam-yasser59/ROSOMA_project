@@ -46,6 +46,12 @@
         <h1>All Shopping</h1>
         <p>Browse every ROSOMA sample product in one place.</p>
       </div>
+      <form class="search-strip" action="/search" method="GET">
+        <label for="home-search">Search products</label>
+        <input id="home-search" name="q" placeholder="Search by name or category">
+        <button class="button" type="submit">Search</button>
+        <a class="button light" href="/secure-search?q=bag">Secure search demo</a>
+      </form>
       <div class="grid" data-products></div>
     </section>
   </main>

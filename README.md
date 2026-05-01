@@ -169,18 +169,54 @@ Do not fix all vulnerabilities for this lab. At least five intentionally vulnera
 
 ## OWASP ZAP Scan Instructions
 
-1. Start ROSOMA locally with `npm start`.
+### Manual Test
+
+1. Start ROSOMA locally with `npm start` or `npm.cmd start` on PowerShell.
 2. Open OWASP ZAP.
-3. Use `http://localhost:3000` as the target.
+3. Set your browser proxy to ZAP if you want to capture manual browsing.
+4. Browse the app manually at `http://localhost:3000` or your configured local port.
+5. Visit `/search?q=bag`, `/scoreboard?name=Student`, `/profile?id=1`, and `/robots.txt`.
+6. Review alerts in the ZAP Alerts tab.
+
+### Automated Scan
+
+1. Start ROSOMA locally.
+2. In ZAP, choose Automated Scan.
+3. Use the local target URL, for example:
+
+```text
+http://localhost:3000
+```
+
 4. Spider the website.
 5. Run Active Scan only against `localhost` or your own local network test host.
-6. Export the ZAP report as HTML or PDF.
+6. Review alerts for missing security headers, SQL injection test behavior, XSS test behavior, forced browsing, and information disclosure.
+
+### Export Report
+
+1. In ZAP, open `Report`.
+2. Choose `Generate Report`.
+3. Select HTML or PDF.
+4. Save the report for your university submission.
 
 Never active scan real websites without written permission.
 
 ## Documentation
 
-The `documentation/` folder contains:
+The `docs/` folder contains the files requested for the security project:
+
+- `attacks-list.md`
+- `sql-injection.md`
+- `reflected-xss.md`
+- `dom-xss.md`
+- `brute-force.md`
+- `idor.md`
+- `hidden-admin.md`
+- `confidential-document.md`
+- `zap-scan.md`
+- `mitigation.md`
+
+The older `documentation/` folder also remains with expanded notes:
 
 - `introduction.md`
 - `brute-force.md`
@@ -206,5 +242,6 @@ public/
   css/
   js/
 database/
+docs/
 documentation/
 ```

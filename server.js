@@ -17,6 +17,10 @@ const PORT = process.env.PORT || 3000;
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+// LOCAL SECURITY LAB NOTE:
+// Helmet is intentionally not used in this educational project so OWASP ZAP can
+// report missing headers such as CSP, X-Frame-Options, X-Content-Type-Options,
+// and HSTS during localhost testing.
 app.use(
   session({
     secret: process.env.SESSION_SECRET || 'rosoma_dev_secret',

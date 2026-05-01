@@ -9,7 +9,7 @@ router.get('/search', async (req, res, next) => {
     const query = req.query.q || '';
     // EDUCATIONAL VULNERABILITY: this route intentionally concatenates user input into SQL.
     // It is unsafe and exists only for a local Software Security lab demonstration.
-    const sql = `SELECT id, name, price, image_url, category, description FROM products WHERE name LIKE '%${query}%' OR description LIKE '%${query}%'`;
+    const sql = `SELECT id, name, price, image_url, category, description FROM products WHERE name LIKE '%${query}%' OR category LIKE '%${query}%' OR description LIKE '%${query}%'`;
     const [products] = await pool.query(sql);
 
     res.send(renderSearchPage({
@@ -32,8 +32,8 @@ router.get('/secure-search', async (req, res, next) => {
     // MITIGATION: this secure route uses prepared statements / parameterized queries.
     // The database receives user input as values, not executable SQL.
     const [products] = await pool.execute(
-      'SELECT id, name, price, image_url, category, description FROM products WHERE name LIKE ? OR description LIKE ?',
-      [likeQuery, likeQuery]
+      'SELECT id, name, price, image_url, category, description FROM products WHERE name LIKE ? OR category LIKE ? OR description LIKE ?',
+      [likeQuery, likeQuery, likeQuery]
     );
 
     res.send(renderSearchPage({

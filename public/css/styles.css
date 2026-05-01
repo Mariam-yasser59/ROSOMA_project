@@ -260,6 +260,19 @@ button.button {
   padding: 24px;
 }
 
+.search-strip {
+  display: grid;
+  grid-template-columns: auto minmax(220px, 1fr) auto auto;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 24px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(123, 95, 79, 0.12);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
 .form-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -436,7 +449,8 @@ th {
   }
 
   .grid,
-  .form-grid {
+  .form-grid,
+  .search-strip {
     grid-template-columns: 1fr;
   }
 
